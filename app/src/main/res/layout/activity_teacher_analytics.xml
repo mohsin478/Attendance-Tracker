@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FAFAFA">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Student Analytics"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#2196F3"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select a student below to audit their 75% attendance rule and issue warnings."
+        android:textSize="16sp"
+        android:textColor="#757575"
+        android:layout_marginBottom="24dp"/>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="2dp"
+        app:strokeColor="#E0E0E0"
+        app:strokeWidth="1dp"
+        android:layout_marginBottom="16dp">
+
+        <ListView
+            android:id="@+id/listViewAnalytics"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="#E0E0E0"
+            android:dividerHeight="1dp"/>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSendBulkAlerts"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="12dp"
+        android:text="Send Warning Alerts (&lt; 75%) ⚠️"
+        android:textSize="16sp"
+        app:cornerRadius="8dp"
+        app:backgroundTint="#D32F2F" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnExportCSV"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Export Data to CSV (Excel) 📊"
+        android:textSize="16sp"
+        app:cornerRadius="8dp"
+        app:backgroundTint="#4CAF50"/>
+
+</LinearLayout>
